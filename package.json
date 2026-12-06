@@ -1,0 +1,23 @@
+{
+  "name": "ayd1_hoja-de-trabajo_202001952",
+  "version": "1.0.0",
+  "description": "\"# Hoja de Trabajo 1 - AYD1\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JJQG0409/AYD1_Hoja-de-trabajo_202001952.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JJQG0409/AYD1_Hoja-de-trabajo_202001952/issues"
+  },
+  "homepage": "https://github.com/JJQG0409/AYD1_Hoja-de-trabajo_202001952#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
