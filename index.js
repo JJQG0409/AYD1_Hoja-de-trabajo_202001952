@@ -5,7 +5,7 @@ const PORT = 3000;
 app.get('/', (req, res) => {
   res.json({
     nombre: 'Jose Javier Quan Garcia',
-    cancion_favorita: 'Zero - Imagine Dragons'
+    album_favorito: 'night vision'
   });
 });
 
